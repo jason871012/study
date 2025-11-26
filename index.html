@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>工業的神經系統：自動化時代的重構</title>
+</head>
+
+<body style="background-color:black">
+        <table border="1" style="border-collapse:collapse; margin:auto;">
+                <colgroup>
+                        <col style="width:150px;">
+                        <col style="width:150px;">
+                        <col style="width:150px;">
+                        <col style="width:150px;">
+                        <col style="width:150px;">
+                </colgroup>
+
+                <tr style="height:30px">
+                        <td colspan="5" style="text-align:center; color: aqua;">工業的神經系統：自動化時代的重構</td>
+                </tr>
+                <tr style="height:50px">
+                        <td colspan="3" style="padding:0;">
+                                <div style="display: flex; width: 100%; height: 100%;">
+                                        <div style="flex: 1; border-right: 1px solid; text-align: center; color: #ffffff;"
+                                                id="thousand"></div>
+                                        <div style="flex: 1; border-right: 1px solid; text-align: center; color: #ffffff;"
+                                                id="hundred">
+                                        </div>
+                                        <div style="flex: 1; border-right: 1px solid; text-align: center; color: #ffffff;"
+                                                id="ten">
+                                        </div>
+                                        <div style="flex: 1; text-align: center; color: #ffffff;" id="one">123</div>
+                                </div>
+                        </td>
+
+                        <td colspan="2" rowspan="4" style="text-align: center;">
+                                <select id="logList" multiple size="10" style="width: 100%; height: 250px;">
+                                </select>
+                        </td>
+                </tr>
+                <tr style="height:60px">
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click1()" id="num1">1</td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click2()" id="num2">2</button></td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click3()" id="num3">3</button></td>
+                </tr>
+                <tr style="height:60px">
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click4()" id="num4">4</button></td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click5()" id="num5">5</button></td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click6()" id="num6">6</button></td>
+                </tr>
+                <tr style="height:60px">
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click7()" id="num7">7</button></td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click8()" id="num8">8</button></td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click9()" id="num9">9</button></td>
+                </tr>
+                <tr style="height:60px">
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="DelAns()" id="del_btn">⭠</button></td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 30px;"
+                                        onclick="click0()" id="num0">0</button></td>
+                        <td style="text-align:center;"><button style="width: 50px; height: 50px; font-size: 15px;"
+                                        onclick="clickenter()" id="enter_btn">確認</button></td>
+                        <td style="text-align:center;"><button style="width: 75px; height: 50px; font-size: 30px;"
+                                        onclick="reset()" id="reset_btn">⟲</button></td>
+                        <td style="text-align:center;"><button style="width: 75px; height: 50px; font-size: 15px;"
+                                        onclick="clicknew()">新研究</button></td>
+                </tr>
+        </table>
+        <!--button onclick="test()">123123123</button-->
+        <script src="number.js"></script>
+</body>
+
+</html>
